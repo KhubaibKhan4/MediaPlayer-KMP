@@ -67,7 +67,7 @@ jobs:
           done
           exit $missing
 
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: zulu
           java-version: 21
